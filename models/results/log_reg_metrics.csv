@@ -1,0 +1,4 @@
+Метрика,Значение
+Train Accuracy,0.8286516853932584
+Validation Accuracy,0.8603351955307262
+Validation ROC-AUC,0.872463768115942
